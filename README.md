@@ -605,6 +605,7 @@
 | [0785-is-graph-bipartite](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0886-possible-bipartition](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0886-possible-bipartition/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -766,6 +767,7 @@
 | [0886-possible-bipartition](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0886-possible-bipartition/) | Medium |
 | [0994-rotting-oranges](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -884,6 +886,7 @@
 | [0743-network-delay-time](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0886-possible-bipartition](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0886-possible-bipartition/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Union-Find
@@ -895,6 +898,7 @@
 | [0695-max-area-of-island](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0886-possible-bipartition](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0886-possible-bipartition/) | Medium |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
