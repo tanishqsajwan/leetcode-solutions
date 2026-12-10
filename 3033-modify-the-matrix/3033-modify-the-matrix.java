@@ -10,7 +10,6 @@ class Solution {
                     matrix[i][j] = max;
                 }
             }
-
         }
         return matrix;
     }
