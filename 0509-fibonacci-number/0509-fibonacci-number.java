@@ -1,13 +1,15 @@
 class Solution {
     public int fib(int n) {
-        int[] dp = new int[n+1];
-        Arrays.fill(dp  ,-1);
-        return calculate(n , dp);
-    }
-    int calculate(int n , int[] dp){
-        if(n <= 1) return n;
-        if(dp[n] != -1) return dp[n];
-        dp[n] = calculate(n-1 , dp) +calculate(n-2 , dp);
-        return dp[n];
+       if(n <= 1) return n;
+        int prevPrev = 0 ;
+        int prev = 1;
+        int curr=0;
+        for(int i =2 ; i <= n ; i++){
+        curr = prev+prevPrev;
+
+        prevPrev = prev;
+        prev = curr;
+        }
+        return curr;
     }
 }
