@@ -29,6 +29,7 @@
 | [0079-word-search](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0120-triangle](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0120-triangle/) | Medium |
 | [0134-gas-station](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0135-candy/) | Hard |
 | [0136-single-number](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0136-single-number/) | Easy |
@@ -420,6 +421,7 @@
 | [0064-minimum-path-sum](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/tanishqsajwan/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0091-decode-ways/) | Medium |
+| [0120-triangle](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0120-triangle/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0198-house-robber](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/0213-house-robber-ii/) | Medium |
