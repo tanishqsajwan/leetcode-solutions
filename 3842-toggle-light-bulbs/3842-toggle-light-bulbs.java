@@ -1,6 +1,5 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        bulbs.sort(Comparator.naturalOrder());
         Set<Integer> store = new HashSet<>();
         for(int i = 0 ; i < bulbs.size() ; i++){ 
             int key = bulbs.get(i);
