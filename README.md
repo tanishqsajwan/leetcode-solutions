@@ -131,6 +131,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -183,6 +184,7 @@
 | [3471-find-the-largest-almost-missing-integer](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -286,6 +288,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/tanishqsajwan/leetcode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/tanishqsajwan/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -364,6 +367,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/tanishqsajwan/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
